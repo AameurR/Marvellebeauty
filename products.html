@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- SEO Meta Tags -->
+  <title>Products | MARVELLE BEAUTY — Luxury Refillable Makeup Palettes & Cosmetics</title>
+  <meta name="description" content="Shop MARVELLE BEAUTY's luxury refillable makeup collection — customizable palettes, blush, bronzer, eyeshadow, and more. Clean, premium cosmetics from 89 DH." />
+  <meta name="keywords" content="customizable makeup palette, refillable makeup Morocco, luxury blush, eyeshadow palette, sustainable cosmetics, clean beauty products, magnetic palette" />
+  <link rel="canonical" href="https://www.marvellebeauty.com/products" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Products | MARVELLE BEAUTY — Luxury Refillable Cosmetics" />
+  <meta property="og:description" content="Explore our full collection of luxury, refillable, and customizable makeup products." />
+  <meta property="og:type" content="website" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<!-- ===================== NAVIGATION ===================== -->
+<nav class="navbar" role="navigation" aria-label="Main navigation">
+  <div class="navbar__inner">
+    <a href="index.html" class="navbar__logo" aria-label="MARVELLE BEAUTY home">MARVELLE <span>BEAUTY</span></a>
+    <ul class="navbar__links" role="list">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="products.html" class="active">Products</a></li>
+      <li><a href="blog.html">Blog</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <a href="products.html" class="btn btn-primary navbar__cta">Build Your Palette</a>
+    <button class="hamburger" aria-label="Open menu"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<div class="mobile-menu" role="dialog" aria-modal="true" aria-label="Mobile navigation">
+  <button class="mobile-menu__close" aria-label="Close menu">&#10005;</button>
+  <a href="index.html">Home</a>
+  <a href="about.html">About Us</a>
+  <a href="products.html">Products</a>
+  <a href="blog.html">Blog</a>
+  <a href="contact.html">Contact</a>
+  <a href="products.html" class="btn btn-primary" style="margin-top:1rem;">Build Your Palette</a>
+</div>
+
+<!-- ===================== PAGE HEADER ===================== -->
+<header class="page-header" aria-labelledby="products-heading">
+  <div class="container">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="index.html">Home</a>
+      <span aria-hidden="true">›</span>
+      <span aria-current="page">Products</span>
+    </nav>
+    <span class="eyebrow">The Collection</span>
+    <h1 id="products-heading">Build Your Perfect Palette</h1>
+    <div class="divider"></div>
+    <p style="max-width:58ch;margin:0 auto;color:var(--text-mid);font-size:1.05rem;">Each product is a refillable, customizable pan that slots effortlessly into our signature Magnetic Palette. Premium pigments, clean formulas, zero compromises.</p>
+  </div>
+</header>
+
+<!-- ===================== CATEGORY FILTER TABS ===================== -->
+<section style="padding:3rem 0 0;background:var(--ivory);">
+  <div class="container">
+    <div class="category-tabs" role="tablist" aria-label="Product categories">
+      <button class="cat-tab active" data-target="all" role="tab" aria-selected="true">All Products</button>
+      <button class="cat-tab" data-target="face" role="tab" aria-selected="false">Face</button>
+      <button class="cat-tab" data-target="eye" role="tab" aria-selected="false">Eye</button>
+      <button class="cat-tab" data-target="lip" role="tab" aria-selected="false">Lip</button>
+      <button class="cat-tab" data-target="accessories" role="tab" aria-selected="false">Accessories</button>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== HOW IT WORKS ===================== -->
+<section style="padding:2rem 0 3rem;background:var(--cream);">
+  <div class="container">
+    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:2rem;text-align:center;">
+      <div style="padding:1.5rem;">
+        <div style="font-size:2rem;margin-bottom:0.75rem;" aria-hidden="true">1️⃣</div>
+        <h3 style="font-size:1.05rem;margin-bottom:0.5rem;">Choose Your Palette</h3>
+        <p style="font-size:0.88rem;color:var(--text-light);margin:0 auto;">Start with our Magnetic Palette — the signature rose gold casing that holds everything together.</p>
+      </div>
+      <div style="padding:1.5rem;">
+        <div style="font-size:2rem;margin-bottom:0.75rem;" aria-hidden="true">2️⃣</div>
+        <h3 style="font-size:1.05rem;margin-bottom:0.5rem;">Select Your Shades</h3>
+        <p style="font-size:0.88rem;color:var(--text-light);margin:0 auto;">Pick any combination of blush, bronzer, highlighter, eyeshadow, and lip pans from our collection.</p>
+      </div>
+      <div style="padding:1.5rem;">
+        <div style="font-size:2rem;margin-bottom:0.75rem;" aria-hidden="true">3️⃣</div>
+        <h3 style="font-size:1.05rem;margin-bottom:0.5rem;">Refill &amp; Refresh</h3>
+        <p style="font-size:0.88rem;color:var(--text-light);margin:0 auto;">When a shade runs out, simply replace the pan — your casing stays beautifully intact forever.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== FACE COLLECTION ===================== -->
+<section class="section category-section" data-category="face" id="face" aria-labelledby="face-heading">
+  <div class="container">
+    <div class="category-header">
+      <h2 id="face-heading" style="white-space:nowrap;">Face Collection</h2>
+      <div class="category-header__line"></div>
+      <span class="eyebrow" style="white-space:nowrap;">Refillable Pans</span>
+    </div>
+    <p style="margin-bottom:2.5rem;color:var(--text-light);">Our face range is designed to give skin a natural, luminous quality — buildable, blendable, and beautiful on every complexion.</p>
+
+    <div class="products-grid">
+
+      <article class="product-card" itemscope itemtype="https://schema.org/Product">
+        <div class="product-card__image">
+          <div class="placeholder-img"
+               role="img"
+               aria-label="MARVELLE BEAUTY Luminous Blush refillable pan — soft rose and warm peach shades for a natural flush"
+               itemprop="image">
+            <div class="ph-icon">🌸</div>
+            <span>Luminous Blush</span>
+          </div>
+          <span class="product-card__badge">Bestseller</span>
+        </div>
+        <div class="product-card__body">
+          <h3 class="product-card__name" itemprop="name">Luminous Blush</h3>
+          <p class="product-card__desc">Finely milled pigments with a silky, skin-like finish. Available in six shades ranging from a translucent coral wash to a deep, velvety berry. Blends seamlessly for a flush that looks genuinely natural.</p>
+          <div class="product-card__footer">
+            <span class="product-card__price" itemprop="price">149 DH</span>
+            <a href="contact.html" class="btn btn-primary" style="padding:0.6rem 1.4rem;font-size:0.72rem;">Customize Now</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="product-card" itemscope itemtype="https://schema.org/Product">
+        <div class="product-card__image">
+          <div class="placeholder-img"
+               role="img"
+               aria-label="MARVELLE BEAUTY Solar Bronzer refillable pan — satin matte sun-kissed warmth for all skin tones"
+               itemprop="image">
+            <div class="ph-icon">☀️</div>
+            <span>Solar Bronzer</span>
+          </div>
+          <span class="product-card__badge">New</span>
+        </div>
+        <div class="product-card__body">
+          <h3 class="product-card__name" itemprop="name">Solar Bronzer</h3>
+          <p class="product-card__desc">A sculpting bronzer that reads effortlessly natural — never orange, never muddy. Two shades designed to complement lighter and deeper skin tones equally, with a satin-matte finish that photographs beautifully.</p>
+          <div class="product-card__footer">
+            <span class="product-card__price" itemprop="price">169 DH</span>
+            <a href="contact.html" class="btn btn-primary" style="padding:0.6rem 1.4rem;font-size:0.72rem;">Customize Now</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="product-card" itemscope itemtype="https://schema.org/Product">
+        <div class="product-card__image">
+          <div class="placeholder-img"
+               role="img"
+               aria-label="MARVELLE BEAUTY Ethereal Highlighter refillable pan — rose gold and champagne glow for a lit-from-within effect"
+               itemprop="image">
+            <div class="ph-icon">✨</div>
+            <span>Ethereal Highlighter</span>
+          </div>
+        </div>
+        <div class="product-card__body">
+          <h3 class="product-card__name" itemprop="name">Ethereal Highlighter</h3>
+          <p class="product-card__desc">An ultra-refined luminizer that gives skin a lit-from-within radiance without ever looking glittery. Available in rose gold, champagne, and pearl — each designed to catch light, not steal the show.</p>
+          <div class="product-card__footer">
+            <span class="product-card__price" itemprop="price">179 DH</span>
+            <a href="contact.html" class="btn btn-primary" style="padding:0.6rem 1.4rem;font-size:0.72rem;">Customize Now</a>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===================== EYE COLLECTION ===================== -->
+<section class="section section--alt category-section" data-category="eye" id="eye" aria-labelledby="eye-heading">
+  <div class="container">
+    <div class="category-header">
+      <h2 id="eye-heading" style="white-space:nowrap;">Eye Collection</h2>
+      <div class="category-header__line"></div>
+      <span class="eyebrow" style="white-space:nowrap;">Refillable Pans</span>
+    </div>
+    <p style="margin-bottom:2.5rem;color:var(--text-light);">Intensely pigmented, expertly blendable — our eyeshadow collection is built to take you from a sheer wash of colour to a full editorial look with ease.</p>
+
+    <div class="products-grid">
+
+      <article class="product-card" itemscope itemtype="https://schema.org/Product">
+        <div class="product-card__image">
+          <div class="placeholder-img"
+               role="img"
+               aria-label="MARVELLE BEAUTY Velvet Eyeshadow refillable pan — richly pigmented matte and shimmer shades for customizable eye looks"
+               itemprop="image">
+            <div class="ph-icon">👁️</div>
+            <span>Velvet Eyeshadow</span>
+          </div>
+          <span class="product-card__badge">Bestseller</span>
+        </div>
+        <div class="product-card__body">
+          <h3 class="product-card__name" itemprop="name">Velvet Eyeshadow</h3>
+          <p class="product-card__desc">Richly pigmented in both matte and shimmer finishes. Each individual pan delivers true-to-pan colour with one sweep — choose from over 30 shades spanning warm nudes, smoky charcoals, and jewel-toned accents.</p>
+          <div class="product-card__footer">
+            <span class="product-card__price" itemprop="price">89 DH</span>
+            <a href="contact.html" class="btn btn-primary" style="padding:0.6rem 1.4rem;font-size:0.72rem;">Customize Now</a>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===================== LIP COLLECTION ===================== -->
+<section class="section category-section" data-category="lip" id="lip" aria-labelledby="lip-heading">
+  <div class="container">
+    <div class="category-header">
+      <h2 id="lip-heading" style="white-space:nowrap;">Lip Collection</h2>
+      <div class="category-header__line"></div>
+      <span class="eyebrow" style="white-space:nowrap;">Refillable Pans</span>
+    </div>
+    <p style="margin-bottom:2.5rem;color:var(--text-light);">A refined edit of lip shades formulated to nourish, define, and last through your longest days — in a refillable pan that slots neatly into your signature palette.</p>
+
+    <div class="products-grid">
+
+      <article class="product-card" itemscope itemtype="https://schema.org/Product">
+        <div class="product-card__image">
+          <div class="placeholder-img"
+               role="img"
+               aria-label="MARVELLE BEAUTY Signature Lip Colour refillable pan — nourishing satin finish lip shades in warm nudes and bold berries"
+               itemprop="image">
+            <div class="ph-icon">💋</div>
+            <span>Signature Lip Colour</span>
+          </div>
+        </div>
+        <div class="product-card__body">
+          <h3 class="product-card__name" itemprop="name">Signature Lip Colour</h3>
+          <p class="product-card__desc">A nourishing, buildable lip product in a satin finish that wears beautifully for hours. Our lip collection spans from the perfect your-lips-but-better nude to a deep, editorial berry — all clean, all refillable.</p>
+          <div class="product-card__footer">
+            <span class="product-card__price" itemprop="price">129 DH</span>
+            <a href="contact.html" class="btn btn-primary" style="padding:0.6rem 1.4rem;font-size:0.72rem;">Customize Now</a>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===================== ACCESSORIES ===================== -->
+<section class="section section--alt category-section" data-category="accessories" id="accessories" aria-labelledby="acc-heading">
+  <div class="container">
+    <div class="category-header">
+      <h2 id="acc-heading" style="white-space:nowrap;">Accessories</h2>
+      <div class="category-header__line"></div>
+      <span class="eyebrow" style="white-space:nowrap;">Palette Systems</span>
+    </div>
+    <p style="margin-bottom:2.5rem;color:var(--text-light);">The foundation of your MARVELLE collection. Our signature accessories are crafted to house, protect, and showcase your curated palette for years to come.</p>
+
+    <div class="products-grid">
+
+      <article class="product-card" itemscope itemtype="https://schema.org/Product">
+        <div class="product-card__image">
+          <div class="placeholder-img"
+               role="img"
+               aria-label="MARVELLE BEAUTY Magnetic Palette — rose gold brushed metal refillable customizable makeup palette casing with magnetic closure"
+               itemprop="image">
+            <div class="ph-icon">✦</div>
+            <span>Magnetic Palette</span>
+          </div>
+          <span class="product-card__badge">Signature</span>
+        </div>
+        <div class="product-card__body">
+          <h3 class="product-card__name" itemprop="name">The Magnetic Palette</h3>
+          <p class="product-card__desc">Our signature brushed rose gold casing. Houses up to 12 interchangeable pans secured by a precision magnetic system. Includes a full-length mirror and a textured interior. Built to last — and designed to look beautiful doing it.</p>
+          <div class="product-card__footer">
+            <span class="product-card__price" itemprop="price">249 DH</span>
+            <a href="contact.html" class="btn btn-primary" style="padding:0.6rem 1.4rem;font-size:0.72rem;">Customize Now</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="product-card" itemscope itemtype="https://schema.org/Product">
+        <div class="product-card__image">
+          <div class="placeholder-img"
+               role="img"
+               aria-label="MARVELLE BEAUTY Signature Bundle — Magnetic Palette plus six curated product pans at a luxury set price"
+               itemprop="image">
+            <div class="ph-icon">🎁</div>
+            <span>Signature Bundle</span>
+          </div>
+          <span class="product-card__badge">Best Value</span>
+        </div>
+        <div class="product-card__body">
+          <h3 class="product-card__name" itemprop="name">The Signature Bundle</h3>
+          <p class="product-card__desc">The complete MARVELLE experience. Our Magnetic Palette paired with a curated selection of six product pans — one blush, one bronzer, one highlighter, two eyeshadows, and one lip colour — chosen to work beautifully together.</p>
+          <div class="product-card__footer">
+            <span class="product-card__price" itemprop="price">699 DH</span>
+            <a href="contact.html" class="btn btn-rose" style="padding:0.6rem 1.4rem;font-size:0.72rem;">Customize Now</a>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===================== PROMISE STRIP ===================== -->
+<section style="background:var(--deep-brown);padding:4rem 0;" aria-label="Product promise">
+  <div class="container">
+    <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:2rem;text-align:center;">
+      <div>
+        <div style="font-size:1.8rem;margin-bottom:0.75rem;" aria-hidden="true">🌿</div>
+        <h3 style="font-family:var(--font-serif);color:var(--champagne);font-size:1rem;margin-bottom:0.5rem;">Clean Formulas</h3>
+        <p style="color:rgba(255,255,255,0.55);font-size:0.82rem;max-width:none;">No parabens, no mineral oils, no synthetic fragrance.</p>
+      </div>
+      <div>
+        <div style="font-size:1.8rem;margin-bottom:0.75rem;" aria-hidden="true">🐰</div>
+        <h3 style="font-family:var(--font-serif);color:var(--champagne);font-size:1rem;margin-bottom:0.5rem;">Cruelty-Free</h3>
+        <p style="color:rgba(255,255,255,0.55);font-size:0.82rem;max-width:none;">Never tested on animals. Always kind.</p>
+      </div>
+      <div>
+        <div style="font-size:1.8rem;margin-bottom:0.75rem;" aria-hidden="true">♻️</div>
+        <h3 style="font-family:var(--font-serif);color:var(--champagne);font-size:1rem;margin-bottom:0.5rem;">Fully Refillable</h3>
+        <p style="color:rgba(255,255,255,0.55);font-size:0.82rem;max-width:none;">Replace individual pans. Never discard a casing.</p>
+      </div>
+      <div>
+        <div style="font-size:1.8rem;margin-bottom:0.75rem;" aria-hidden="true">💎</div>
+        <h3 style="font-family:var(--font-serif);color:var(--champagne);font-size:1rem;margin-bottom:0.5rem;">Luxury Quality</h3>
+        <p style="color:rgba(255,255,255,0.55);font-size:0.82rem;max-width:none;">Benchmarked against the world's finest cosmetics.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== CTA BANNER ===================== -->
+<section class="cta-banner" aria-labelledby="products-cta-heading">
+  <div class="container">
+    <span class="eyebrow" style="color:var(--champagne);display:block;text-align:center;margin-bottom:1rem;">Need Help Choosing?</span>
+    <h2 id="products-cta-heading">Not Sure Where<br />to Start?</h2>
+    <p>Our team in Casablanca is happy to help you build the perfect customizable palette for your skin tone, lifestyle, and beauty goals.</p>
+    <div class="btn-actions">
+      <a href="contact.html" class="btn btn-light">Contact Our Team</a>
+      <a href="blog.html" class="btn btn-outline" style="border-color:rgba(255,255,255,0.4);color:var(--white);">Read Our Beauty Guide</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== FOOTER ===================== -->
+<footer class="footer" role="contentinfo">
+  <div class="container">
+    <div class="footer__top">
+      <div>
+        <div class="footer__logo">MARVELLE <span>BEAUTY</span></div>
+        <p class="footer__tagline">Luxury. Sustainable. Yours. We believe that beautiful makeup and a beautiful planet go hand in hand.</p>
+        <div class="footer__social" aria-label="Social media links">
+          <a href="#" aria-label="Instagram"><span aria-hidden="true">📷</span></a>
+          <a href="#" aria-label="TikTok"><span aria-hidden="true">🎵</span></a>
+          <a href="#" aria-label="Pinterest"><span aria-hidden="true">📌</span></a>
+        </div>
+      </div>
+      <div>
+        <div class="footer__col-title">Quick Links</div>
+        <ul class="footer__links" role="list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="products.html">Products</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer__col-title">Contact</div>
+        <div class="footer__contact">
+          <p>📍 24 Avenue Mohammed V,<br />Casablanca, Morocco</p>
+          <p>📞 <a href="tel:+212658249136">+212 6 58 24 91 36</a></p>
+          <p>✉️ <a href="mailto:hello@marvellebeauty.com">hello@marvellebeauty.com</a></p>
+        </div>
+      </div>
+      <div>
+        <div class="footer__col-title">Stay in the Edit</div>
+        <p style="font-size:0.85rem;margin-bottom:0.75rem;">Be the first to hear about new shades, sustainable beauty tips, and exclusive launches.</p>
+        <form class="footer__newsletter-form" aria-label="Newsletter signup">
+          <input type="email" placeholder="Your email address" aria-label="Email address" required />
+          <button type="submit">Subscribe</button>
+        </form>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <p>&copy; 2025 MARVELLE BEAUTY. All rights reserved. Founded by Marwa Baqarhi.</p>
+      <div style="display:flex;gap:1.5rem;">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Use</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>
